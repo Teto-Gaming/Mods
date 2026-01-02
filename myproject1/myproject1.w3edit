@@ -1,0 +1,45 @@
+{
+    "name": "myproject1",
+    "modName": "GigaTeto",
+    "version": "1.1",
+    "gameVersion": "",
+    "description": "just a teto. just in velen. just a GigaTeto\n\nmodel used: https://sketchfab.com/3d-models/kasane-teto-2a6ec1ee89404fffb99b402b1405317c \nall credits for model to this guy",
+    "thumbnail": "",
+    "author": "",
+    "idSpace": 10000000,
+    "workshopId": 0,
+    "succesfullyCooked": true,
+    "dependencies": [],
+    "excludedDlc": [
+        "dlc1",
+        "dlc2",
+        "dlc3",
+        "dlc4",
+        "dlc5",
+        "dlc6",
+        "dlc7",
+        "dlc8",
+        "dlc9",
+        "dlc10",
+        "dlc11",
+        "dlc12",
+        "dlc13",
+        "dlc14",
+        "dlc15",
+        "dlc16",
+        "dlc17",
+        "dlc18",
+        "dlc19",
+        "dlc20",
+        "ep1",
+        "bob"
+    ],
+    "dirtyTileCellIndices": {
+        "levels\\novigrad\\novigrad.w2w": [
+            [
+                24,
+                24
+            ]
+        ]
+    }
+}
